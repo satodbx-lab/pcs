@@ -1,4 +1,5 @@
 import { ventures, venturesNote } from "@/lib/site";
+import Link from "next/link";
 import { SectionHead } from "@/components/section-head";
 import { Reveal } from "@/components/reveal";
 
@@ -26,6 +27,12 @@ export function Ventures() {
 
         <Reveal className="mt-4">
           <p className="text-[0.8rem] leading-[1.8] text-muted">※ {venturesNote}</p>
+          <Link
+            href="/contact"
+            className="mt-5 inline-flex rounded-sm bg-brand px-5 py-3 text-[0.9rem] font-bold text-brand-contrast transition-colors hover:bg-brand-ink"
+          >
+            お問い合わせはこちら
+          </Link>
         </Reveal>
       </div>
     </section>

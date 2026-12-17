@@ -6,7 +6,7 @@ import { AnimatePresence, motion } from "motion/react";
 import { site } from "@/lib/site";
 import { ThemeToggle } from "@/components/theme-toggle";
 import { Mark } from "@/components/mark";
-import { AnnouncementBar } from "@/components/announcement-bar";
+import { AnnouncementBar, VenturesBanner } from "@/components/announcement-bar";
 
 const menu = [
   { href: "/#style", label: "PCSスタイルとは" },
@@ -22,6 +22,7 @@ export function SiteHeader() {
   return (
     <>
     <AnnouncementBar />
+    <VenturesBanner />
     <header className="sticky top-0 z-30 border-b border-line bg-ground/85 backdrop-blur-md">
       <div className="mx-auto flex min-h-16 max-w-[1120px] items-center gap-3 px-5 py-3 sm:px-8">
         <button
