@@ -9,7 +9,7 @@ export function VenturesBanner() {
           仕事紹介
         </span>
         <span className="font-bold text-ink">
-          大手ECサイト特約店募集／業務用ロボット投資
+          大手ECサイト特約店募集／業務用ロボット投資／収納代行法人募集
         </span>
         <TrackedLink
           href="/#ventures"
