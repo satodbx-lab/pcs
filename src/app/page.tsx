@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { SiteHeader } from "@/components/site-header";
 import { Hero } from "@/components/hero";
 import { ConsultationSpotlight } from "@/components/consultation-spotlight";
+import { Outsourcing } from "@/components/outsourcing";
 import { EraShift } from "@/components/era-shift";
 import { SupportPillars } from "@/components/support-pillars";
 import { Concerns } from "@/components/concerns";
@@ -23,6 +24,7 @@ export default function Home() {
       <SiteHeader />
       <main className="flex-1">
         <Hero />
+        <Outsourcing />
         <ConsultationSpotlight />
         <EraShift />
         <SupportPillars />
