@@ -24,7 +24,7 @@ export function Outsourcing() {
         <SectionHead
           eyebrow="Outsourcing ／ 業務委託"
           title="経理と営業は、任せてしまえばいい"
-          lead="一人で経営していると、本業のほかに経理も営業も自分でやらなければなりません。人を雇うほどではないけれど、自分の時間は確実に取られている。そういう仕事を引き受けます。AIを使って効率化するので、人を雇うより断然安く済みます。"
+          lead="一人で経営していると、本業のほかに経理も営業も自分でやらなければなりません。人を雇うほどではないけれど、自分の時間は確実に取られている。そういう仕事を引き受けます。AIを使って効率化するので、人を雇うより断然安く済みます。AI社員を入れる。難しいと感じるなら、外部に任せてしまえばいい。"
         />
 
         <div className="grid gap-px overflow-hidden rounded-md border border-line bg-line sm:grid-cols-2 lg:grid-cols-3">
